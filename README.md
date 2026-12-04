@@ -1,1 +1,6 @@
-# Sandwedges
+# Sandwedges customer website V2
+This is a frontend overlay, not a replacement for the existing full stack project. Copy the contents of this `public/` folder into the existing Sandwedges project's `public/` folder (overwrite index.html only and add the other files). Keep the existing api/store.js, package.json, vercel.json, admin.html, admin.js, style.css, environment variables and private Blob store. Deploy from that complete project to the existing Vercel project. Do NOT deploy this overlay alone if you want admin and online ordering to work.
+
+Preview: extract the ZIP and open public/index.html, or from the extracted folder run `python -m http.server 8000 --directory public` and visit http://localhost:8000. Reference menu and bag work locally; checkout and tracking require the existing /api/store endpoint. The staff portal is also part of the existing deployment, not this overlay.
+
+All six photographs are crops of the original supplied café images, saved without upscaling or intentional blur. Actual individual product photos were not supplied. Menu cards therefore use clear typography instead of invented food photography. Photos are not claimed to depict particular dishes. Confirm addresses, prices and numbers before publishing.
