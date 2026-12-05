@@ -1,0 +1,25 @@
+/* V26 — packaging-inspired connected brush lettering. The logo is a traced vector,
+   not an installable alphabet. Pacifico is a stylistic approximation. */
+:root{--store-display:"Pacifico","Brush Script MT","Segoe Script",cursive;--display-font:var(--store-display);--store-body:"Bricolage Grotesque",Arial,sans-serif}
+h1,h2,h3,.wordmark:not(.original-logo),.category-list strong,.mood-tile strong,.product h3,.outlet h2,.outlet-grid h3,.footer-top h2,.story-copy h2,.bb-menu .text-menu-group summary h3{font-family:var(--store-display);font-weight:400;letter-spacing:0;text-transform:none;font-style:normal;line-height:1.35}
+.premium-copy h1{font-family:var(--store-display);font-size:clamp(64px,10.5vw,155px);line-height:1.36;letter-spacing:-.035em;text-transform:none;padding:.02em .1em .1em;margin:0 0 18px;text-shadow:1px 1px 0 #FFFFF0,2px 2px 0 #FFFFF0,3px 3px 0 #171717,4px 4px 0 #171717,5px 5px 0 #171717,6px 6px 0 #171717,8px 10px 0 #17171735}
+.premium-copy h1 span{display:inline-block;padding:0 .05em .12em;text-shadow:1px 1px 0 #171717,2px 2px 0 #171717,3px 3px 0 #171717,4px 4px 0 #171717,5px 5px 0 #171717,6px 6px 0 #171717,8px 10px 0 #17171735}
+.section-head h2,.pageintro h1,.bold-band .section-head h2,.footer-top h2,.photo-story h2,.story-copy h2{font-family:var(--store-display);font-size:clamp(36px,5.1vw,75px);line-height:1.32;letter-spacing:-.02em;text-transform:none}
+.bold-category .category-list a strong{font-family:var(--store-display);font-weight:400;font-size:clamp(19px,2.05vw,31px);line-height:1.35;text-transform:none;letter-spacing:-.02em;overflow-wrap:normal}
+.bold-category .category-list a{align-items:center}
+.bold-faves .product h3,.menu-grid .product h3,.saved-page .product h3{font-family:var(--store-display);font-size:clamp(18px,1.6vw,25px);font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none}
+.word-story .story-copy h2.word-zoom{font-family:var(--store-display);font-size:clamp(44px,7.6vw,112px);line-height:1.45;letter-spacing:-.025em;text-transform:none}
+.word-story .zoom-word{padding:0 .07em .1em}
+.word-story .word-zoom .zoom-word{text-shadow:1px 1px 0 #171717,2px 2px 0 #E85420,3px 3px 0 #E85420,4px 4px 0 #E85420}
+.word-story .word-zoom .word-line:last-child .zoom-word:last-child{text-shadow:1px 1px 0 #171717,2px 2px 0 #FFFFF0,3px 3px 0 #FFFFF0,4px 4px 0 #FFFFF0}
+.bold-outlets .outlet-grid h3,.outlet-grid h3,.outlet h2{font-family:var(--store-display);font-size:clamp(30px,3.7vw,52px);line-height:1.4;text-transform:none;letter-spacing:0}
+.bb-menu h1,.bb-menu .pageintro h1{font-family:var(--store-display);font-size:clamp(45px,7vw,94px);line-height:1.3;text-transform:none;letter-spacing:0}
+.bb-menu .text-menu-group>summary h3,.bb-menu .text-menu-group>summary strong{font-family:var(--store-display);font-weight:400;font-size:clamp(23px,2.7vw,34px);line-height:1.4;letter-spacing:0;text-transform:none}
+.bb-menu .text-menu-item h3,.bb-menu .text-menu-item h4,.bb-menu .text-menu-item .product-name{font-family:var(--store-display);font-weight:400;font-size:19px;line-height:1.4;letter-spacing:0;text-transform:none}
+.nav nav a{font-family:var(--store-body);font-weight:800}
+.footgrid .wordmark:not(.original-logo){font-family:var(--store-display);text-transform:none;letter-spacing:0}
+.footgrid h3{font-family:var(--store-display);font-size:19px;line-height:1.4;letter-spacing:0;text-transform:none}
+.form label,.price,.qty,.quantity-control,.eyebrow,.button,.textlink,.tag,.category-index,.app-tabs,.app-search,.navright,input,select,textarea{font-family:var(--store-body)}
+@media(max-width:1050px){.bold-category .category-list a strong{font-size:clamp(22px,3.1vw,30px)}}
+@media(max-width:720px){.premium-copy h1{font-size:clamp(40px,10.3vw,76px);line-height:1.4;letter-spacing:-.045em;margin:4px 0 15px;text-shadow:1px 1px 0 #FFFFF0,2px 2px 0 #171717,3px 3px 0 #171717}.premium-copy h1 span{text-shadow:1px 1px 0 #171717,2px 2px 0 #171717,3px 3px 0 #171717}.section-head h2,.pageintro h1,.bold-band .section-head h2,.footer-top h2{font-size:clamp(28px,7vw,44px);line-height:1.4}.bold-category .category-list a strong{font-size:clamp(16px,4.6vw,23px);line-height:1.4;overflow-wrap:normal}.bold-category .category-list a .category-link-arrow{width:23px;height:23px}.bold-faves .product h3,.menu-grid .product h3,.saved-page .product h3{font-size:19px;line-height:1.4}.word-story .story-copy h2.word-zoom{font-size:clamp(31px,7.5vw,61px);line-height:1.5}.word-story .word-line{display:block}.bold-outlets .outlet-grid h3,.outlet h2{font-size:30px}.bb-menu .text-menu-group>summary h3{font-size:24px}.bb-menu .text-menu-item h3,.bb-menu .text-menu-item h4{font-size:18px}}
+@media(max-width:360px){.premium-copy h1{font-size:36px}.bold-category .category-list a strong{font-size:16px;overflow-wrap:anywhere}}
