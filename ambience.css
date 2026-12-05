@@ -7,15 +7,15 @@
 .ambient-lights span{transform-origin:50% 0;animation:cafe-sway 7s ease-in-out infinite;will-change:transform}
 .ambient-lights span:nth-child(2n){animation-delay:-2s}
 .ambient-lights span:nth-child(3n){animation-delay:-4.1s}
-.ambient-lights span:after{animation:none;opacity:1;background:#fff0bf;border-color:#ffce8b;box-shadow:0 0 12px 5px #ffc567a0,0 0 32px 12px #ffad4140;transition:background .48s,border-color .48s,box-shadow .65s,opacity .48s;box-sizing:border-box}
-[data-theme=dark] .ambient-lights span:after{box-shadow:0 0 13px 5px #ffb955a0,0 0 45px 15px #ff883145}
-[data-bulbs=off] .ambient-lights span:after{background:#ab9a83;border-color:#938371;box-shadow:none;opacity:.68}
-[data-theme=dark][data-bulbs=off] .ambient-lights span:after{background:#504942;border-color:#74695c;box-shadow:none;opacity:.8}
+.ambient-lights span:after{animation:none;opacity:1;background:#FFFFFF;border-color:#E85420;box-shadow:0 0 12px 5px #E85420A0,0 0 32px 12px #E8542040;transition:background .48s,border-color .48s,box-shadow .65s,opacity .48s;box-sizing:border-box}
+[data-theme=dark] .ambient-lights span:after{box-shadow:0 0 13px 5px #E85420A0,0 0 45px 15px #E8542045}
+[data-bulbs=off] .ambient-lights span:after{background:#171717;border-color:#171717;box-shadow:none;opacity:.68}
+[data-theme=dark][data-bulbs=off] .ambient-lights span:after{background:#171717;border-color:#171717;box-shadow:none;opacity:.8}
 [data-bulbs=off] .ambient-lights span{animation-play-state:paused}
 @keyframes cafe-sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
 .ambience-controls{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;margin-top:-6px;padding:6px 0 10px}
 .ambience-caption{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:10px;letter-spacing:.14em;font-weight:650}
-.ambience-dot{display:block;width:6px;height:6px;border-radius:50%;background:#e5a04c;box-shadow:0 0 9px #e5a04c90;transition:background .4s,box-shadow .4s}
+.ambience-dot{display:block;width:6px;height:6px;border-radius:50%;background:#E85420;box-shadow:0 0 9px #E8542090;transition:background .4s,box-shadow .4s}
 [data-bulbs=off] .ambience-dot{background:var(--muted);box-shadow:none}
 .lights-switch{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:8px 12px 8px 13px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-weight:600;box-shadow:var(--shadow);transition:border-color .2s,background .2s,transform .2s;cursor:pointer}
 .lights-switch:hover{border-color:var(--orange)}
@@ -25,9 +25,9 @@
 .lights-label{display:flex;align-items:center;gap:7px;font-size:12px;white-space:nowrap}
 .lights-label b{font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:650;min-width:20px}
 .switch-track{display:block;width:38px;height:22px;border-radius:99px;background:var(--muted);padding:3px;flex:none;transition:background .35s}
-.switch-knob{display:block;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 4px #0003;transform:translateX(0);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
-.lights-switch[aria-checked=true] .switch-track{background:#b9421c}
-[data-theme=dark] .lights-switch[aria-checked=true] .switch-track{background:#c35c2b}
+.switch-knob{display:block;width:16px;height:16px;border-radius:50%;background:#FFFFFF;box-shadow:0 1px 4px #17171733;transform:translateX(0);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.lights-switch[aria-checked=true] .switch-track{background:#E85420}
+[data-theme=dark] .lights-switch[aria-checked=true] .switch-track{background:#E85420}
 .lights-switch[aria-checked=true] .switch-knob{transform:translateX(16px)}
 .premium-hero-grid{padding-top:18px}
 .premium-copy{animation:none}
@@ -44,7 +44,7 @@
 .category-list a{transition:background .25s,box-shadow .25s}
 .category-list a:hover{box-shadow:inset 0 -2px var(--orange)}
 .product,.outlet-card{transition:transform .25s,border-color .25s,box-shadow .25s}
-.product:hover,.outlet-card:hover{transform:translateY(-4px);box-shadow:0 14px 32px #00000014}
+.product:hover,.outlet-card:hover{transform:translateY(-4px);box-shadow:0 14px 32px #17171714}
 .product .add{transition:background .2s,color .2s,transform .18s}
 .product .add:active,.qty button:active{transform:scale(.93)}
 .hero-main .photo-frame img,.mood-tile img,.premium-gallery .photo-frame img,.photo-story .photo-frame img{transition:transform .7s cubic-bezier(.2,.75,.25,1)}
