@@ -1,6 +1,6 @@
 /* V21 — tactile, dimensional storefront using only the three brand colours */
-:root{--depth-edge:var(--brand-charcoal);--depth-lift:6px;--depth-dark:#17171735;--depth-light:#FFFFFF28}
-:root[data-theme=dark]{--depth-edge:var(--brand-orange);--depth-dark:#17171790;--depth-light:#FFFFFF20}
+:root{--depth-edge:var(--brand-charcoal);--depth-lift:6px;--depth-dark:#17171735;--depth-light:#FFFFF028}
+:root[data-theme=dark]{--depth-edge:var(--brand-orange);--depth-dark:#17171790;--depth-light:#FFFFF020}
 .premium-hero{padding-bottom:35px}
 .premium-hero-grid{position:relative;overflow:visible;border:2px solid var(--brand-charcoal);box-shadow:0 5px 0 var(--brand-charcoal),0 10px 0 var(--brand-charcoal),0 16px 24px #17171730;perspective:1100px;isolation:isolate}
 :root[data-bulbs=on] .premium-hero-grid{box-shadow:0 5px 0 var(--brand-charcoal),0 10px 0 var(--brand-charcoal),0 16px 24px #17171730,0 0 42px var(--sw-reflection)}
