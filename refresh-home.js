@@ -1,0 +1,1 @@
+(()=>{"use strict";if(!("serviceWorker"in navigator))return;const url=new URL("sw.js",document.baseURI);navigator.serviceWorker.register(url,{updateViaCache:"none"}).then(reg=>reg.update()).catch(()=>{});})();
