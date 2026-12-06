@@ -1,0 +1,10 @@
+/* V29 — scroll reveal, independent of the existing 3D pointer tilt. */
+.scroll-zoom-word{display:inline-block;transform-origin:50% 65%;white-space:nowrap}
+.premium-copy h1 .scroll-zoom-word{display:inline-block;max-width:none;color:inherit;text-shadow:inherit}
+.premium-copy h1 .scroll-zoom-line{display:inline-block}
+.premium-copy h1 .scroll-zoom-line .scroll-zoom-word{color:inherit;text-shadow:inherit}
+.scroll-zoom-ready .scroll-zoom-word{opacity:0;scale:.72;translate:0 .12em}
+.scroll-zoom-ready.scroll-zoom-visible .scroll-zoom-word{animation:scroll-word-in .86s cubic-bezier(.18,.78,.25,1) both;animation-delay:calc(var(--zoom-order,0)*105ms)}
+@keyframes scroll-word-in{0%{opacity:0;scale:.72;translate:0 .12em}62%{opacity:1;scale:1.065;translate:0 0}100%{opacity:1;scale:1;translate:0 0}}
+@media(max-width:720px){.scroll-zoom-ready.scroll-zoom-visible .scroll-zoom-word{animation-duration:.72s;animation-delay:calc(var(--zoom-order,0)*85ms)}}
+@media(prefers-reduced-motion:reduce){.scroll-zoom-ready .scroll-zoom-word,.scroll-zoom-ready.scroll-zoom-visible .scroll-zoom-word{animation:none!important;opacity:1;scale:1;translate:none}}
