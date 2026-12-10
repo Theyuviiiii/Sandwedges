@@ -1,7 +1,7 @@
 (()=>{"use strict";
 const KEY="sw-saved-items",menu=window.REFERENCE_MENU||[];
 let saved=new Set;try{const value=JSON.parse(localStorage.getItem(KEY)||"[]");if(Array.isArray(value))saved=new Set(value.map(String))}catch{}
-const known=new Map(menu.map(m=>[String(m.id),m]));
+const known=new Map(menu.map(m=>[String(m.id),m]));window.addEventListener('sw-live-catalogue',e=>{if(!Array.isArray(e.detail?.menu))return;known.clear();for(const m of e.detail.menu)known.set(String(m.id),m);makeSaved();decorate()});
 const heart='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 8.7c0 4.5-8.8 9.8-8.8 9.8S3.2 13.2 3.2 8.7A4.7 4.7 0 0 1 12 6.5a4.7 4.7 0 0 1 8.8 2.2Z"/></svg>';
 const q=(s,r=document)=>r.querySelector(s);const money=n=>"₹"+Number(n).toLocaleString("en-IN");
 function write(){try{localStorage.setItem(KEY,JSON.stringify([...saved]))}catch{}}
