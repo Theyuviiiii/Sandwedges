@@ -84,3 +84,15 @@ main .fine{font-size:12px;line-height:1.55}
 :root .topline,:root[data-theme=dark] .topline{background:#E85420;color:#171717}
 :root .topline .announcement,:root .topline .announcement span,:root .topline .announcement a{color:#171717}
 :root .topline .announcement a:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* Bottom-right developer credit and compact outlet selector. */
+footer .copyright{align-items:center;gap:8px 16px}
+footer .copyright .setupgo-credit{width:auto;margin:0 0 0 auto;padding:0;justify-content:flex-end;text-align:right;flex:0 0 auto}
+footer .copyright .setupgo-credit a{padding:2px 0;min-height:24px}
+.bag-outlet{display:grid;gap:6px;margin:15px 0 14px;text-align:left}
+.bag-outlet label{font:700 13px/1.4 var(--ui-font);color:var(--ink)}
+.bag-outlet select{width:100%;min-width:0;min-height:44px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);font:550 14px/1.4 var(--ui-font);color-scheme:light}
+:root[data-theme=dark] .bag-outlet select{color-scheme:dark}
+.bag-outlet select:focus-visible{outline:2px solid var(--brand-orange);outline-offset:2px}
+.bag-outlet .fine,.outlet-status{margin:0;font-size:12px;line-height:1.45}
+@media(max-width:480px){footer .copyright{margin-top:18px}footer .copyright .setupgo-credit{margin-left:auto}}
