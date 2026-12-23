@@ -25,9 +25,9 @@ footer{border-top:2px solid var(--brand-orange);background:var(--brand-charcoal)
 @media(max-width:360px){.bold-category .category-list a strong{font-size:19px}.bold-category .category-list a .category-link-arrow{width:21px;height:21px}}
 @media(prefers-reduced-motion:reduce){.bold-category .category-list a{transition:none!important;transform:none!important}}
 
-/* Clearly visible developer attribution in desktop and mobile footers. */
-footer .setupgo-credit{display:flex;justify-content:center;margin:28px auto 0;padding-top:20px;border-top:1px solid rgba(255,255,240,.25)}
-footer .setupgo-credit a{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 9px;min-height:44px;padding:10px 18px;color:#fffff0;background:#171717;border:1px solid #e85420;border-radius:999px;font-size:14px;line-height:1.35;text-decoration:none;text-align:center}
-footer .setupgo-credit a strong{font-size:18px;font-weight:800;color:#ff925f;text-decoration:underline;text-underline-offset:3px}
-footer .setupgo-credit a:hover,footer .setupgo-credit a:focus-visible{background:#34231b;outline:2px solid #ff925f;outline-offset:3px}
-@media(max-width:600px){footer .setupgo-credit{margin-top:20px}footer .setupgo-credit a{font-size:13px;padding:9px 14px}footer .setupgo-credit a strong{font-size:16px}}
+
+/* Compact developer credit. */
+footer .setupgo-credit{display:flex;justify-content:center;margin:14px auto 0;padding:0}
+footer .setupgo-credit a{display:inline-flex;align-items:center;gap:4px;min-height:28px;padding:3px 6px;color:#fffff0;font-size:12px;line-height:1.4;text-decoration:none}
+footer .setupgo-credit a strong{font-size:12px;font-weight:700;color:#ff925f;text-decoration:underline;text-underline-offset:2px}
+footer .setupgo-credit a:focus-visible{outline:2px solid #ff925f;outline-offset:2px}
