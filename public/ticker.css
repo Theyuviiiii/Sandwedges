@@ -1,0 +1,20 @@
+/* Orange ribbon inside the charcoal section, continuously moving left to right. */
+.menu-ticker.vibe-strip{background:#171717;border:0;padding:10px 0;color:#171717}
+.menu-ticker .ticker-shell{display:flex;align-items:stretch;gap:8px;width:100%;max-width:none;margin:0 auto;padding:0 10px}
+.menu-ticker .ticker-window{min-width:0;flex:1;overflow:hidden;background:#E85420;color:#171717}
+.menu-ticker .ticker-track{display:flex;width:max-content;min-width:200%;align-items:center;animation:sw-ticker-right 25s linear infinite;will-change:transform}
+.menu-ticker .ticker-group{display:flex;flex:1 0 auto;align-items:center;justify-content:space-around;gap:28px;min-height:46px;padding:0 24px;white-space:nowrap;font:650 14px/1.35 var(--ui-font,system-ui,sans-serif)}
+.menu-ticker .ticker-group strong{font-size:12px;letter-spacing:.06em;font-weight:800}
+.menu-ticker .ticker-group a{color:#171717;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.menu-ticker .ticker-group a:hover,.menu-ticker .ticker-group a:focus-visible{text-decoration:underline;text-underline-offset:3px;outline-color:#171717}
+.menu-ticker .ticker-dot{font-weight:800}
+.menu-ticker .ticker-control{display:grid;place-items:center;align-self:stretch;width:44px;min-height:44px;flex-shrink:0;background:#E85420;border:0;border-radius:0;color:#171717;font:800 17px/1 system-ui;cursor:pointer}
+.menu-ticker .ticker-control[hidden]{display:none}
+.menu-ticker .ticker-control:focus-visible{outline:2px solid #fffff0;outline-offset:2px}
+@keyframes sw-ticker-right{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+.menu-ticker .ticker-window:hover .ticker-track,.menu-ticker[data-paused=true] .ticker-track{animation-play-state:paused}
+.menu-ticker .ticker-window:focus-within .ticker-track{animation:none;transform:none;min-width:100%;will-change:auto}
+.menu-ticker .ticker-window:focus-within{overflow-x:auto}
+.menu-ticker .ticker-window:focus-within .ticker-group[aria-hidden=true]{display:none}
+@media(max-width:720px){.menu-ticker.vibe-strip{padding:7px 0}.menu-ticker .ticker-shell{padding:0 7px;gap:6px}.menu-ticker .ticker-group{min-height:40px;gap:20px;padding:0 16px;font-size:13px}.menu-ticker .ticker-group strong{font-size:11px}.menu-ticker .ticker-control{width:40px}}
+@media(prefers-reduced-motion:reduce){.menu-ticker .ticker-track{animation:none;transform:none;min-width:100%;width:auto;will-change:auto}.menu-ticker .ticker-group{flex-wrap:wrap;white-space:normal;gap:8px 14px;padding:6px 12px;justify-content:center}.menu-ticker .ticker-group[aria-hidden=true],.menu-ticker .ticker-control{display:none}}
